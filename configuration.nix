@@ -90,12 +90,11 @@
 
   environment.systemPackages = with pkgs; [
     vim
-    neovim
     wget
     git
     kitty
-    waybar
-    hyprpaper 
+    #waybar
+    #hyprpaper 
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
