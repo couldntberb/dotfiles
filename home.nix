@@ -12,14 +12,13 @@
 		};
 
 		#Enable hyprland at boot
-		#profileExtra = ''
-		#	if [ -z "$WAYLAND_DISPLAY" ] && [ "$XDG_VTNR" = 1 ]; then
-		#		exec hyprland
-		#	fi
-		#'';
+		profileExtra = ''
+			if [ -z "$WAYLAND_DISPLAY" ] && [ "$XDG_VTNR" = 1 ]; then
+				exec hyprland
+			fi
+		'';
 	};
 
-	#programs.git.enable = true;
 	programs.git = {
 		enable = true;
 		settings = {
@@ -31,6 +30,10 @@
 	};
 
 	#home.file.".config/nvim".source = ./config/nvim;
+	xdg.configFile."hypr" = {
+		source = config.lib.file.mkOutOfStoreSymlink "/home/robyn/dotfiles/config/hypr/";
+		recursive = true;
+	};
 
 	home.packages = with pkgs; [
 		neovim
