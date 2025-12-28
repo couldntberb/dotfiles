@@ -24,8 +24,8 @@
 		enable = true;
 		settings = {
 			user = {
-				name = "robyn"
-				email = "robynblack01@gmail.com"
+				name = "robyn";
+				email = "robynblack01@gmail.com";
 			};
 		};
 	};
