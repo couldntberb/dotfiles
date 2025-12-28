@@ -42,11 +42,11 @@
       layout = "us";
       variant = "";
     };
-
-    # Enable the GNOME Desktop Environment.
-    displayManager.gdm.enable = true;
-    desktopManager.gnome.enable = true;
   };
+
+  # Enable the GNOME Desktop Environment.
+  services.displayManager.gdm.enable = true;
+  services.desktopManager.gnome.enable = true;
 
   #getty autologin. try enabling after getting wayland working?
   #services.getty.autologinUser = "robyn";
@@ -59,7 +59,7 @@
   services.printing.enable = true;
 
   # Enable sound with pipewire.
-  hardware.pulseaudio.enable = false;
+  services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
     enable = true;
@@ -93,8 +93,6 @@
     wget
     git
     kitty
-    #waybar
-    #hyprpaper 
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];

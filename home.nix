@@ -41,5 +41,11 @@
 		nixpkgs-fmt
 		nodejs
 		gcc
+		kdePackages.dolphin
+
+		#hypr packages
+		hyprpaper
+		waybar
+		wofi
 	];
 }
