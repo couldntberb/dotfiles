@@ -3,8 +3,8 @@
 {
 	home.username = "robyn";
 	home.homeDirectory = "/home/robyn";
-	programs.git.enable = true;
 	home.stateVersion = "25.11";
+
 	programs.bash = {
 		enable = true;
 		shellAliases = {
@@ -17,6 +17,17 @@
 		#		exec hyprland
 		#	fi
 		#'';
+	};
+
+	#programs.git.enable = true;
+	programs.git = {
+		enable = true;
+		settings = {
+			user = {
+				name = "robyn"
+				email = "robynblack01@gmail.com"
+			};
+		};
 	};
 
 	#home.file.".config/nvim".source = ./config/nvim;
